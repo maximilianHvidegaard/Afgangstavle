@@ -1,0 +1,65 @@
+/* Styling for the main window */
+QWidget {
+    background-color: #000d2a;
+    padding: 10px;
+}
+
+/* Styling for each departure box */
+QLabel {
+    font-size: 16px; /* Default font size */
+    color: #050d2d;  /* Text color */
+    background-color: #ffffff; /* White background */
+    border: 2px solid #e2b23e; /* Gold border */
+    border-radius: 10px; /* Rounded corners */
+    padding: 0; /* Ensure content starts at the top */
+    margin: 5px; /* Spacing between boxes */
+    position: relative; /* Proper positioning for child elements */
+}
+
+/* Styling for the header section */
+.header {
+    background-color: #e0e0e0; /* Light gray background */
+    border-bottom: 1px solid #cccccc; /* Bottom border */
+    padding: 10px; /* Padding inside the header */
+    text-align: center; /* Center-align the header text */
+}
+
+/* Styling for headers inside the header section */
+.header h2 {
+    margin: 0; /* Remove default margin */
+    font-size: 20px; /* Larger font size for the header */
+    font-weight: bold; /* Bold header text */
+    color: #000000; /* Black text color */
+}
+
+/* Styling for the content section */
+.content {
+    padding: 10px; /* Padding inside the content area */
+}
+
+/* Styling for bullet point lists inside the content section */
+.content ul {
+    margin: 0; /* Remove default margin */
+}
+
+.content li {
+    margin-bottom: 10pxpx; /* Spacing between list items */
+    font-size: 16px; /* Font size for list items */
+    color: #333333; /* Dark gray text color */
+}
+
+/* Styling for specific text elements */
+.bus-line {
+    font-weight: bold; /* Bold bus line text */
+    color: #e63946; /* Red color for bus line */
+}
+
+.destination {
+    font-style: italic; /* Italicize destination text */
+    color: #1d3557; /* Blue color for destination */
+}
+
+.time {
+    font-size: 12px; /* Smaller font size for time */
+    color: #457b9d; /* Light blue color for time */
+}
